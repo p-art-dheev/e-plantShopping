@@ -1,0 +1,42 @@
+<svg viewBox="0 0 1600 1000" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMax slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#16321f"/>
+      <stop offset="55%" stop-color="#264d33"/>
+      <stop offset="100%" stop-color="#3f6b45"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f3d38a"/>
+      <stop offset="100%" stop-color="#d6a24c" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#sky)"/>
+  <circle cx="1220" cy="260" r="260" fill="url(#sun)"/>
+  <circle cx="1220" cy="260" r="90" fill="#e9c477" opacity="0.9"/>
+
+  <!-- distant hill -->
+  <path d="M0 620 C 250 560 450 600 700 560 C 950 520 1150 600 1600 540 L1600 1000 L0 1000 Z" fill="#1f4429" opacity="0.85"/>
+  <!-- near hill -->
+  <path d="M0 720 C 300 660 500 740 800 690 C 1100 640 1300 720 1600 660 L1600 1000 L0 1000 Z" fill="#16321f"/>
+
+  <!-- big leaf silhouettes left -->
+  <g fill="#0f2416" opacity="0.9">
+    <path d="M-40 1000 C -20 780 90 640 260 600 C 200 720 160 860 170 1000 Z"/>
+    <path d="M60 1000 C 90 820 210 700 380 660 C 320 780 270 900 280 1000 Z"/>
+    <path d="M180 1000 C 210 860 300 770 420 740 C 380 830 350 920 355 1000 Z"/>
+  </g>
+  <!-- big leaf silhouettes right -->
+  <g fill="#0f2416" opacity="0.9">
+    <path d="M1640 1000 C 1620 780 1510 640 1340 600 C 1400 720 1440 860 1430 1000 Z"/>
+    <path d="M1540 1000 C 1510 820 1390 700 1220 660 C 1280 780 1330 900 1320 1000 Z"/>
+  </g>
+
+  <!-- scattered fireflies / highlight dots -->
+  <g fill="#f3d38a" opacity="0.7">
+    <circle cx="420" cy="420" r="3"/>
+    <circle cx="700" cy="360" r="2.4"/>
+    <circle cx="980" cy="440" r="2.8"/>
+    <circle cx="1150" cy="500" r="2.2"/>
+    <circle cx="300" cy="500" r="2"/>
+  </g>
+</svg>
